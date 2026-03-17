@@ -77,3 +77,28 @@ A API ficará em:
 ```json
 { "status": "pago" }
 ```
+
+##  Gera o migration
+
+```bah
+npm run migration:generate
+```
+Agora será criado um arquivo dentro de:
+
+src/migrations
+
+
+Mas o banco ainda está vazio.
+
+Rodar migration (AGORA cria tabela)
+```bash
+
+npm run migration:run
+```
+
+Agora sim:
+
+<img width="299" height="148" alt="image" src="https://github.com/user-attachments/assets/852d628c-dd47-4053-9467-f9e2cb4bb118" />
+
+
+
