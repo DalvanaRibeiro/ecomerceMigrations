@@ -20,6 +20,23 @@ CREATE DATABASE ecommerce;
 
 3) Ajuste o `.env` se necessário.
 
+## 3.1)  Gera o migration
+
+```bah
+npm run migration:generate
+```
+Agora será criado um arquivo dentro de:
+
+src/migrations
+
+
+Mas o banco ainda está vazio.
+
+Rodar migration (AGORA cria tabela)
+```bash
+
+npm run migration:run
+```
 4) Rode:
 ```bash
 npm run dev
@@ -78,23 +95,6 @@ A API ficará em:
 { "status": "pago" }
 ```
 
-##  Gera o migration
-
-```bah
-npm run migration:generate
-```
-Agora será criado um arquivo dentro de:
-
-src/migrations
-
-
-Mas o banco ainda está vazio.
-
-Rodar migration (AGORA cria tabela)
-```bash
-
-npm run migration:run
-```
 
 Agora sim:
 
